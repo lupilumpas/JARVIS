@@ -1,5 +1,7 @@
 {
   "commands": {
-    "teste": "Olá! Comando recebido."
+    "teste": "Olá! Comando recebido.",
+    "oi": "Olá! Como posso ajudar?",
+    "quem é você": "Eu sou o JARVIS."
   }
 }
