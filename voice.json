@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "language": "pt-BR",
+  "input": {
+    "type": "microphone"
+  },
+  "output": {
+    "type": "speech"
+  }
+}
