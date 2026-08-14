@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "files": {
+    "config": "config.json",
+    "commands": "commands.json",
+    "responses": "responses.json"
+  }
+}
